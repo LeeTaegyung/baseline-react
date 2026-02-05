@@ -42,15 +42,11 @@ export default defineConfig([
     },
 
     rules: {
-      /* =========================
-       * Prettier
-       * ======================= */
+      // Prettier
       'prettier/prettier': ['error', { endOfLine: 'auto' }],
       ...prettierConfig.rules,
 
-      /* =========================
-       * TypeScript
-       * ======================= */
+      // TypeScript
       'no-unused-vars': 'off',
       '@typescript-eslint/no-unused-vars': [
         'warn',
@@ -58,9 +54,7 @@ export default defineConfig([
       ],
       '@typescript-eslint/no-explicit-any': 'warn',
 
-      /* =========================
-       * Imports
-       * ======================= */
+      // Imports
       'simple-import-sort/imports': 'error',
       'simple-import-sort/exports': 'error',
 
@@ -70,14 +64,10 @@ export default defineConfig([
 
       'unused-imports/no-unused-imports': 'error',
 
-      /* =========================
-       * Safety
-       * ======================= */
+      // Safety
       'no-unsafe-optional-chaining': 'warn',
 
-      /* =========================
-       * React
-       * ======================= */
+      // React
       'react-refresh/only-export-components': [
         'warn',
         { allowConstantExport: true },
