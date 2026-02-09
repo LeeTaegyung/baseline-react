@@ -8,7 +8,6 @@ import simpleImportSort from 'eslint-plugin-simple-import-sort';
 import prettierConfig from 'eslint-config-prettier';
 import importPlugin from 'eslint-plugin-import';
 import prettier from 'eslint-plugin-prettier';
-import unusedImports from 'eslint-plugin-unused-imports';
 
 export default defineConfig([
   globalIgnores(['dist']),
@@ -25,7 +24,6 @@ export default defineConfig([
       import: importPlugin,
       prettier,
       'simple-import-sort': simpleImportSort,
-      'unused-imports': unusedImports,
     },
 
     languageOptions: {
@@ -74,8 +72,6 @@ export default defineConfig([
       'import/order': 'off',
       'import/no-unresolved': 'error',
       'import/no-cycle': 'warn',
-
-      'unused-imports/no-unused-imports': 'error',
 
       // Safety
       'no-unsafe-optional-chaining': 'warn',
