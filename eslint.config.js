@@ -55,7 +55,20 @@ export default defineConfig([
       '@typescript-eslint/no-explicit-any': 'warn',
 
       // Imports
-      'simple-import-sort/imports': 'error',
+      'simple-import-sort/imports': [
+        'error',
+        {
+          groups: [
+            ['^\\u0000'],
+            ['^react', '^next'],
+            ['^@?\\w'],
+            ['^@/'],
+            ['^\\.\\.(?!/?$)', '^\\.\\./?$', '^\\./(?=[^/]*/*$)', '^\\./?$'],
+            ['^.+\\.?(css|scss|sass|less)$'],
+            ['^.+\\.svg(\\?.*)?$'],
+          ],
+        },
+      ],
       'simple-import-sort/exports': 'error',
 
       'import/order': 'off',
